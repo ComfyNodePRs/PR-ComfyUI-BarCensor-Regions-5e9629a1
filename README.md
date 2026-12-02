@@ -1,6 +1,6 @@
 # ComfyUI-BarCensor
 
-Censor a region with **solid-color bars**, or take the mask and do other things with it
+Censor a region with **solid-color bars**, or take the mask and do other things with it. You can feed in a manually drawn mask or the result of an automatic image recognition tool.
 
 A fork of [ComfyUI-BarCensor]([https://github.com/1038lab/ComfyUI-Mosaic](https://github.com/InfinityTechnology/ComfyUI-BarCensor))
 

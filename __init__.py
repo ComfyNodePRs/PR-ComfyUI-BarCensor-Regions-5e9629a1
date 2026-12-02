@@ -1,15 +1,13 @@
-from .barcensor import BarCensor
+from .barcensorregions import BarCensorRegions
 from .mask_merge import MaskMerge
 
 NODE_CLASS_MAPPINGS = {
-    "BarCensor": BarCensor,
-    "MaskMerge": MaskMerge,
+    "BarCensorRegions": BarCensorRegions,
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "BarCensor": "Bar Censor (Parallel Bars)",
-    "MaskMerge": "Mask Merge (Combine Overlaps)",
+    "BarCensorRegions": "Bar Censor Regions (Parallel Bars)",
 }
 
 __all__ = ["NODE_CLASS_MAPPINGS", "NODE_DISPLAY_NAME_MAPPINGS",
-           "BarCensor", "MaskMerge"]
+           "BarCensorRegions"]

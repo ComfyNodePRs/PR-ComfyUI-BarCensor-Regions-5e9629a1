@@ -1,7 +1,7 @@
 [project]
-name = "ComfyUI-BarCensor"
+name = "ComfyUI-BarCensorRegions"
 version = "1.0.0"
-description = "ComfyUI custom nodes for bar censor (parallel solid-color bars) and mask merging."
+description = "Generate multiple bars from masked areas"
 license = { file = "LICENSE" }
 requires-python = ">=3.8"
 
@@ -13,10 +13,10 @@ classifiers = [
 ]
 
 [project.urls]
-Repository = "https://github.com/InfinityTechnology/ComfyUI-BarCensor"
-"Bug Tracker" = "https://github.com/InfinityTechnology/ComfyUI-BarCensor/issues"
+Repository = "https://github.com/iliketigerz/ComfyUI-BarCensor-Regions"
+"Bug Tracker" = "https://github.com/iliketigerz/ComfyUI-BarCensor-Regions/issues"
 Upstream = "https://github.com/1038lab/ComfyUI-Mosaic"
 
 [tool.comfy]
-PublisherId = "infitec9440"
-DisplayName = "ComfyUI-BarCensor"
+PublisherId = "iliketigers"
+DisplayName = "ComfyUI-BarCensorRegions"

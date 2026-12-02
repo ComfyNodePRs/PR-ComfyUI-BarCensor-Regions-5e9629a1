@@ -473,7 +473,7 @@ class BarCensorRegions:
                 ),
 
                 "region_mode": (
-                    ["whole_mask", "separate_regions"],
+                    ["separate_regions", "whole_mask"],
                 ),
 
                 "min_region_area": (
@@ -488,8 +488,8 @@ class BarCensorRegions:
 
                 "angle_mode": (
                     [
-                        "auto_rect",
                         "auto_pca",
+                        "auto_rect",
                         "horizontal",
                         "vertical",
                         "diagonal_down",
@@ -769,12 +769,3 @@ class BarCensorRegions:
                 zero,
                 "BarCensorRegions: failed, passthrough"
             )
-
-
-NODE_CLASS_MAPPINGS = {
-    "BarCensorRegions": BarCensorRegions,
-}
-
-NODE_DISPLAY_NAME_MAPPINGS = {
-    "BarCensorRegions": "Bar Censor (Parallel Bars)",
-}
